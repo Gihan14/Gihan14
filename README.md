@@ -27,4 +27,4 @@ Passionate about software development, artificial intelligence, Networking, algo
 ### 📫 Connect with Me
 - **LinkedIn:** [gihan-sandakelum](www.linkedin.com/in/gihan-sandakelum-19797b349)
 - **GitHub:** [Gihan14](https://github.com/Gihan14)
-- **Figma:** [Gihan Sandakelum](https://www.figma.com/@gihansandakelum)
+
